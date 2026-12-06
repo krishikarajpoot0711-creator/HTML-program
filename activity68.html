@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Social Media</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            padding: 8px;
+        }
+
+        .container {
+            width: 595px;
+            height: 137px;
+            background-color: #303750;
+            padding: 23px 55px;
+            color: rgb(255, 254, 254);
+        }
+
+        .small-heading {
+            color: #ad9a4e;
+            font-size: 11px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 23px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 7px;
+        }
+
+        button {
+            width: 105px;
+            height: 34px;
+            border: 1px solid #dab943;
+            border-radius: 5px;
+            background: transparent;
+            color: white;
+            font-size: 12px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 9px;
+            cursor: pointer;
+        }
+
+        .icon {
+            color: #aeb4c3;
+            font-size: 15px;
+        }
+
+        .email {
+            background-color: #ffc400;
+            color: #424965;
+            border-color: #ffc400;
+        }
+
+        .email .icon {
+            color: #303750;
+        }
+
+        button:hover {
+            background-color: #e3b500;
+            color: #303750;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <p class="small-heading">Social Media</p>
+
+        <h2>Let's be friends</h2>
+
+        <div class="buttons">
+
+            <button onclick="openLink('https://linkedin.com')">
+                LinkedIn
+                <span class="icon">in</span>
+            </button>
+
+            <button onclick="openLink('https://github.com')">
+                Github
+                <span class="icon"></span>
+            </button>
+
+            <button onclick="openLink('https://youtube.com')">
+                Youtube
+                <span class="icon">▶</span>
+            </button>
+
+            <button class="email"
+                onclick="openLink('https://mail.google.com/mail/u/0/#inbox')">
+                Email
+                <span class="icon">✉</span>
+            </button>
+
+        </div>
+
+    </div>
+
+    <script>
+        function openLink(url) {
+            window.open(url, "_blank");
+        }
+    </script>
+
+</body>
+</html>
